@@ -1,0 +1,5 @@
+recorded_raw.jmx
+recording.xml
+*.log.tmp
+jmeter.log
+gh_status.txt
